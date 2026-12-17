@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What a viral chart can't tell you about diversity of thought</title>
+  <meta name="description" content="A viral chart of Democrats' and Republicans' answers, and what changes when you ask different questions.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- All words on this page come from content/content.md. Elements ask for a block with data-c="block-id". -->
+</head>
+<body>
+  <a class="skip" href="#s1">Skip to the story</a>
+  <div id="load-error" class="load-error" hidden></div>
+
+  <!-- ============================== OPENING ============================== -->
+  <header class="hero" id="top">
+    <div class="wrap">
+      <h1 data-c="hero-title"></h1>
+      <p class="subtitle" data-c="hero-subtitle" data-c-mode="inline"></p>
+      <!-- The viral graphic's headline and subhead, as plain quoted text in this page's own type -->
+      <blockquote class="hero-quote">
+        <p class="hero-quote-head" data-c="hero-quote-headline" data-c-mode="inline"></p>
+        <p class="hero-quote-sub" data-c="hero-quote-subhead" data-c-mode="inline"></p>
+      </blockquote>
+      <p class="source hero-quote-attribution" data-c="hero-quote-attribution" data-c-mode="inline"></p>
+    </div>
+    <div class="wrap mid">
+      <figure class="hero-figure">
+        <!-- Figure 2(b) of the paper, reproduced under CC BY 4.0 (cropped) -->
+        <img id="hero-figure" src="img/figure2b.png" width="947" height="385" alt="" data-c-img-alt="hero-figure-alt">
+        <figcaption class="source" data-c="hero-figure-credit" data-c-mode="inline"></figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <p class="center hero-actions">
+        <a class="down" href="#s1" data-c="hero-down"></a>
+        <a class="down try-link" href="#s7" data-c="hero-try"></a>
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================== 1 ============================== -->
+    <section id="s1" class="section">
+      <div class="wrap">
+        <h2 data-c="s1-heading"></h2>
+        <div class="prose" data-c="s1-intro"></div>
+        <div class="prose shared" data-c="s1-shared"></div>
+      </div>
+      <div class="wrap wide scrolly">
+        <div class="scrolly-graphic">
+          <div id="s1-chart" class="netbox"></div>
+          <div id="s1-legend"></div>
+          <p class="source" data-c="s1-source" data-c-mode="inline"></p>
+        </div>
+        <div class="scrolly-steps">
+          <div class="step" data-step="1"><div data-c="s1-step1"></div></div>
+          <div class="step" data-step="2"><div data-c="s1-step2"></div></div>
+          <div class="step" data-step="3"><div data-c="s1-step3"></div></div>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="prose" data-c="s1-campus"></div>
+        <div class="prose" data-c="s1-national"></div>
+      </div>
+    </section>
+
+    <!-- ============================== 2 ============================== -->
+    <section id="s2" class="section">
+      <div class="wrap">
+        <h2 data-c="s2-heading"></h2>
+        <div class="prose" data-c="s2-intro"></div>
+        <div class="prose" data-c="s2-bridge"></div>
+      </div>
+      <div class="wrap mid">
+        <figure class="panel single">
+          <div class="panel-head">
+            <figcaption id="s2-title" class="panel-title accent"></figcaption>
+            <button id="s2-toggle" class="btn" type="button" aria-pressed="false"></button>
+          </div>
+          <div id="s2-chart" class="netbox"></div>
+          <div id="s2-legend"></div>
+        </figure>
+      </div>
+      <div class="wrap">
+        <div class="prose" data-c="s2-after"></div>
+        <h3 data-c="s2-hist-heading"></h3>
+        <div class="prose" data-c="s2-hist-intro"></div>
+      </div>
+      <div class="wrap mid">
+        <div id="s2-hist" class="hist"></div>
+      </div>
+      <div class="wrap">
+        <div class="prose caption" data-c="s2-hist-caption"></div>
+        <div class="prose callout" data-c="s2-searched"></div>
+      </div>
+    </section>
+
+    <!-- ============================== 3 ============================== -->
+    <section id="s3" class="section">
+      <div class="wrap">
+        <h2 data-c="s3-heading"></h2>
+        <div class="prose" data-c="s3-intro"></div>
+      </div>
+      <div class="wrap mid">
+        <div id="s3-pair" class="two-up bars-pair" role="group">
+          <div id="s3-a"></div>
+          <div id="s3-b"></div>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="prose caption" data-c="s3-pair-caption"></div>
+        <p class="source" data-c="s3-pair-source" data-c-mode="inline"></p>
+
+        <h3 data-c="s3-wording-heading"></h3>
+        <div class="prose" data-c="s3-wording-intro"></div>
+        <div class="wording-box">
+          <div id="s3-wording-toggle" class="segmented" role="group">
+            <button type="button" class="btn" data-v="natfare" data-c="s3-wording-btn-a" aria-pressed="true"></button>
+            <button type="button" class="btn" data-v="natfarey" data-c="s3-wording-btn-b" aria-pressed="false"></button>
+          </div>
+          <p id="s3-question" class="question" aria-live="polite"></p>
+          <div id="s3-wording-bars"></div>
+        </div>
+        <div class="prose caption" data-c="s3-wording-caption"></div>
+        <p class="source" data-c="s3-wording-source" data-c-mode="inline"></p>
+      </div>
+    </section>
+
+    <!-- ============================== 5 ============================== -->
+    <section id="s5" class="section">
+      <div class="wrap">
+        <h2 data-c="s5-heading"></h2>
+        <div class="prose" data-c="s5-body"></div>
+      </div>
+    </section>
+
+    <!-- ============================== 6 ============================== -->
+    <section id="s6" class="section">
+      <div class="wrap">
+        <div class="card" id="read-card">
+          <h2 data-c="s6-heading"></h2>
+          <div class="card-body" data-c="s6-card"></div>
+          <p class="card-footer" data-c="s6-card-footer" data-c-mode="inline"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 7 ============================== -->
+    <section id="s7" class="section try">
+      <div class="wrap">
+        <h2 data-c="s7-heading"></h2>
+        <div class="prose" data-c="s7-intro"></div>
+      </div>
+      <div class="wrap wide">
+        <div class="try-bar">
+          <div id="pg-presets" class="presets" role="group">
+            <span class="presets-label" data-c="s7-presets-label"></span>
+            <button type="button" class="btn accent-btn" data-preset="viral" data-c="s7-preset-viral"></button>
+            <button type="button" class="btn" data-preset="mirror" data-c="s7-preset-mirror"></button>
+            <button type="button" class="btn" data-preset="random" data-c="s7-preset-random"></button>
+          </div>
+          <button type="button" id="pg-share" class="btn share-btn"></button>
+        </div>
+        <div class="playground">
+          <div class="pg-stage">
+            <div id="pg-chart" class="netbox"></div>
+            <div id="pg-legend"></div>
+            <p id="pg-result" class="pg-result" aria-live="polite"></p>
+            <p id="pg-note" class="pg-note"></p>
+            <p class="strip-title" data-c="s7-strip-label" data-c-mode="inline"></p>
+            <div id="pg-strip" class="pg-strip"></div>
+            <div id="pg-challenges" class="challenges" role="group">
+              <span class="presets-label" data-c="s7-challenges-label"></span>
+              <button type="button" class="btn chal" data-ch="dem"><span data-c="s7-challenge-dem"></span></button>
+              <button type="button" class="btn chal" data-ch="equal"><span data-c="s7-challenge-equal"></span></button>
+              <button type="button" class="btn chal" data-ch="more"><span data-c="s7-challenge-more"></span></button>
+            </div>
+            <p id="pg-challenge-msg" class="pg-challenge-msg" aria-live="polite"></p>
+          </div>
+          <div class="pg-picker">
+            <div class="pg-head">
+              <h3 data-c="s7-picker-label"></h3>
+              <p id="pg-count" class="pg-count" aria-live="polite"></p>
+            </div>
+            <p id="pg-max" class="pg-max" aria-live="polite"></p>
+            <div class="pg-chosen-row">
+              <span class="pg-chosen-label" data-c="s7-chosen-label"></span>
+              <div id="pg-chosen" class="pg-chosen" role="group"></div>
+            </div>
+            <div class="pg-controls">
+              <input id="pg-search" class="pg-search" type="search" autocomplete="off">
+              <label class="pg-sort-label"><span data-c="s7-topics-label"></span>
+                <select id="pg-topic"></select></label>
+              <label class="pg-sort-label"><span data-c="s7-sort-label"></span>
+                <select id="pg-sort"></select></label>
+            </div>
+            <p id="pg-sort-help" class="pg-legend"></p>
+            <p class="pg-legend" data-c="s7-bar-legend" data-c-mode="inline"></p>
+            <div id="pg-list" class="pg-list"></div>
+            <p id="pg-nomatch" class="pg-legend" data-c="s7-no-match" data-c-mode="inline" hidden></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 8 ============================== -->
+    <section id="s8" class="section">
+      <div class="wrap">
+        <h2 data-c="s8-heading"></h2>
+        <details id="methods" class="methods">
+          <summary data-c="s8-summary"></summary>
+          <div class="faq">
+            <details>
+              <summary data-c="faq-55-q"></summary>
+              <div class="prose" data-c="faq-55-a"></div>
+              <div id="boot-fig" class="boot-fig" role="img"></div>
+              <div class="prose" data-c="faq-55-after"></div>
+            </details>
+            <details>
+              <summary data-c="faq-typical-q"></summary>
+              <div class="prose" data-c="faq-typical-a"></div>
+            </details>
+            <details id="faq-people">
+              <summary data-c="faq-people-q"></summary>
+              <div class="prose" data-c="faq-people-a"></div>
+            </details>
+            <details>
+              <summary data-c="faq-robust-q"></summary>
+              <div class="prose" data-c="faq-robust-a"></div>
+            </details>
+            <details>
+              <summary data-c="faq-limits-q"></summary>
+              <div class="prose" data-c="faq-limits-a"></div>
+            </details>
+          </div>
+          <h3 data-c="methods-heading"></h3>
+          <div class="prose notes">
+            <div id="how-networks" data-c="how-networks"></div>
+            <div id="how-drawing" data-c="how-drawing"></div>
+            <div id="how-data" data-c="how-data"></div>
+            <div id="how-replication" data-c="how-replication"></div>
+            <div id="how-b" data-c="how-b"></div>
+            <div id="how-c" data-c="how-c"></div>
+            <div id="how-multiverse" data-c="how-multiverse"></div>
+            <div id="how-pair" data-c="how-pair"></div>
+            <div id="how-wording" data-c="how-wording"></div>
+            <div id="how-playground" data-c="how-playground"></div>
+            <div id="credits" data-c="credits"></div>
+            <p class="credits-name" data-c="credits-name" data-c-mode="inline"></p>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span data-c="credits-name"></span> · <span data-c="footer"></span></div>
+  </footer>
+
+  <script src="js/vendor/d3.v7.9.0.min.js"></script>
+  <script src="js/vendor/marked.12.0.2.min.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/fa2.js"></script>
+  <script src="js/net.js"></script>
+  <script src="js/sections.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
